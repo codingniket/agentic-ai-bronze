@@ -1,0 +1,11 @@
+[project]
+name = "kidbrain-ai"
+version = "0.1.0"
+description = "Agentic AI learning assistant for children"
+requires-python = ">=3.11"
+dependencies = [
+    "gradio>=4.44.0",
+    "huggingface-hub>=0.24.0",
+    "python-dotenv>=1.0.0",
+]
+ 
